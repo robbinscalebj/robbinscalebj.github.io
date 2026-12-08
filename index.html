@@ -1,0 +1,227 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Caleb J. Robbins</title>
+<meta name="description" content="Caleb J. Robbins, freshwater ecologist at Baylor University. Detritus and organic matter, watershed controls on water quality, eutrophication, and ecological predictability.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600&family=Geist+Mono:wght@400;500&display=swap">
+<link rel="stylesheet" href="styles.css">
+<script src="script.js" defer></script>
+</head>
+<body id="top">
+
+<header class="site-header wrap">
+  <a class="site-name" href="#top">Caleb J. Robbins</a>
+  <nav aria-label="Primary">
+    <a href="#work">Work</a>
+    <a href="#research">Research</a>
+    <a href="#methods">Methods</a>
+    <a href="#publications">Publications</a>
+    <a class="pill" href="files/Robbins_CV.pdf">CV</a>
+  </nav>
+</header>
+
+<main>
+  <section class="hero wrap">
+    <div class="intro">
+      <div class="portrait" aria-hidden="true">CR</div>
+      <h1>Caleb J. Robbins</h1>
+      <p class="role">Assistant Research Scientist, Center for Reservoir and Aquatic Systems Research, Baylor University</p>
+      <p class="lede">I study how carbon and nutrients move from landscapes into freshwaters, how they change once there, and whether we can predict those dynamics as environments change.</p>
+      <div class="buttons">
+        <a class="button primary" href="files/Robbins_CV.pdf">Download CV
+          <svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v12m0 0l-5-5m5 5l5-5M5 20h14"/></svg></a>
+        <a class="button" href="#TODO-github">GitHub</a>
+        <a class="button" href="#TODO-scholar">Google Scholar</a>
+      </div>
+      <!-- Email is spelled out, not linked, to keep it away from address scrapers -->
+      <p class="contact"><span>ORCID 0000-0001-9579-295X</span><span>Caleb_Robbins [at] baylor [dot] edu</span></p>
+    </div>
+
+    <figure class="carousel" aria-label="Figures from my work">
+      <div class="slides">
+        <img class="slide is-active" src="figures/revisiting-k.svg"
+          alt="Illustration: litter decay curves, with a highlighted curve whose breakdown rate changes over time"
+          data-title="Revisiting k." data-caption="Illustration: stream litter seldom breaks down at one constant rate; k changes as litter ages.">
+        <img class="slide" src="figures/litterbayes.svg" aria-hidden="true"
+          alt="Illustration: posterior draws of a two-pool decomposition model around its mean, with observed litter-bag points"
+          data-title="litterbayes." data-caption="Illustration: a two-pool decomposition model fit in a Bayesian framework, with posterior draws around the mean.">
+        <img class="slide" src="figures/polymixis.svg" aria-hidden="true"
+          alt="Illustration: high-frequency dissolved oxygen with mixing-driven drops, then a forecast whose uncertainty band widens"
+          data-title="Polymixis and predictability." data-caption="Illustration: mixing events knock high-frequency dissolved oxygen down, and forecast uncertainty widens with lead time.">
+        <img class="slide" src="figures/reservoir-profiles.svg" aria-hidden="true"
+          alt="Illustration: reservoir water temperature by depth through a season, with brief mixing events and fall turnover"
+          data-title="CRASR monitoring data." data-caption="Illustration: reservoir temperature by depth through a season. Stratification builds, mixing breaks it briefly, then turnover.">
+      </div>
+      <figcaption><strong class="caption-title">Revisiting k.</strong> <span class="caption-text">Illustration: stream litter seldom breaks down at one constant rate; k changes as litter ages.</span></figcaption>
+      <div class="carousel-controls" hidden>
+        <div class="dots">
+          <button type="button" aria-label="Show figure 1: Revisiting k" aria-pressed="true"></button>
+          <button type="button" aria-label="Show figure 2: litterbayes" aria-pressed="false"></button>
+          <button type="button" aria-label="Show figure 3: Polymixis and predictability" aria-pressed="false"></button>
+          <button type="button" aria-label="Show figure 4: CRASR monitoring data" aria-pressed="false"></button>
+        </div>
+        <button type="button" class="pause">Pause</button>
+      </div>
+    </figure>
+  </section>
+
+  <section id="work" class="section wrap">
+    <div class="section-inner">
+      <div class="section-head">
+        <h2>Selected work</h2>
+        <a class="arrow-link" href="#TODO-github">All repositories ↗</a>
+      </div>
+      <div class="section-body cards">
+        <article class="card">
+          <p class="kind">R package · in development</p>
+          <h3 class="mono">litterbayes</h3>
+          <p>Bayesian models for litter-bag decomposition data, including nonlinear two-pool mass-loss models fit with brms. Headed for CRAN.</p>
+          <div class="links"><a class="arrow-link" href="#TODO-litterbayes-repo">Repository ↗</a></div>
+        </article>
+        <article class="card">
+          <p class="kind">Paper and code · L&amp;O Letters, 2025</p>
+          <h3>Revisiting k</h3>
+          <p>Stream litter breakdown is usually summarized with a single constant rate, k. This paper shows that breakdown rates vary through time.</p>
+          <div class="links">
+            <a class="arrow-link" href="https://doi.org/10.1002/lol2.70029">Paper ↗</a>
+            <a class="arrow-link" href="#TODO-revisiting-k-code">Code ↗</a>
+          </div>
+        </article>
+        <article class="card">
+          <p class="kind">Paper and code · Limnology &amp; Oceanography</p>
+          <h3>Polymixis and predictability</h3>
+          <p>Does frequent mixing make high-frequency dissolved oxygen harder to predict in lakes and reservoirs? A test of where forecasts hold up and where they break.</p>
+          <div class="links">
+            <a class="arrow-link" href="https://doi.org/10.1002/lno.12650">Paper ↗</a>
+            <a class="arrow-link" href="#TODO-polymixis-code">Code ↗</a>
+          </div>
+        </article>
+        <article class="card">
+          <p class="kind">GitHub organization</p>
+          <h3>CRASR on GitHub</h3>
+          <p>Open data-science work from the Center for Reservoir and Aquatic Systems Research: water-quality analysis pipelines and lab databasing software.</p>
+          <div class="links"><a class="arrow-link" href="#TODO-crasr-org">Organization ↗</a></div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="research" class="section wrap">
+    <div class="section-inner">
+      <div class="section-head"><h2>Research</h2></div>
+      <div class="section-body areas">
+        <div class="area">
+          <svg class="icon" viewBox="0 0 32 32" aria-hidden="true"><path d="M7 25 C5 13 13 5 26 6 C27 19 19 27 7 25 Z"/><path d="M7 25 L19 13"/></svg>
+          <h3>Detritus and organic matter</h3>
+          <p>How leaves, wood and dissolved organic carbon fuel stream food webs and cycle nutrients as they decompose, from single-stream experiments to global syntheses.</p>
+        </div>
+        <div class="area">
+          <svg class="icon" viewBox="0 0 32 32" aria-hidden="true"><path d="M16 29 V19 L7 9 M16 19 L25 11 M7 9 L4 4 M7 9 L11 4 M25 11 L28 5 M25 11 L21 5"/></svg>
+          <h3>Watershed controls on water quality</h3>
+          <p>From central Alaska to central Texas: how land cover, storms, drought and wastewater set the nutrients that reach streams and reservoirs, and how those controls shift over decades.</p>
+        </div>
+        <div class="area">
+          <svg class="icon" viewBox="0 0 32 32" aria-hidden="true"><path d="M3 9 C7 6 11 12 16 9 C21 6 25 12 29 9"/><circle cx="10" cy="19" r="3"/><circle cx="20" cy="17" r="2.5"/><circle cx="15" cy="26" r="2.5"/><circle cx="25" cy="25" r="2"/></svg>
+          <h3>Eutrophication in lakes and reservoirs</h3>
+          <p>How nitrogen and phosphorus supply, nitrogen fixation and stoichiometry shape phytoplankton, cyanobacteria and water clarity in nutrient-rich lakes and reservoirs.</p>
+        </div>
+        <div class="area">
+          <svg class="icon" viewBox="0 0 32 32" aria-hidden="true"><path d="M3 21 L8 17 L12 19 L15 15"/><path d="M15 15 L29 6 M15 15 L29 24"/><path d="M15 15 L29 15" stroke-dasharray="3 3"/></svg>
+          <h3>Ecological predictability</h3>
+          <p>When can we forecast water quality, and why do forecasts fail? I test predictability across sites, timescales and conditions, such as reservoirs that mix frequently, and treat forecast failures as clues to how these systems work.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="methods" class="section wrap">
+    <div class="section-inner">
+      <div class="section-head">
+        <h2>Methods</h2>
+        <p class="note">How I measure, combine and model freshwater data, and how I check that the answers hold up.</p>
+      </div>
+      <div class="section-body">
+        <div class="method-group">
+          <h3>Data</h3>
+          <div class="method-grid">
+            <div><h4>Field experiments</h4><p>Whole-stream dissolved organic carbon additions in a boreal Alaska headwater, stream mesocosms that compare leaf species, and flow-controlled experimental channels for nutrient effects on decomposition.</p></div>
+            <div><h4>Long-term and high-frequency records</h4><p>Decades of monitoring records from central Alaska streams, analyzed alongside high-frequency temperature and oxygen profiles in reservoirs and storm-event samples that catch the nutrient pulses routine grab samples miss.</p></div>
+            <div><h4>Lab analytics and data quality</h4><p>Nutrient chemistry and dissolved-gas methods such as membrane-inlet mass spectrometry, run through pipelines that carry detection limits and QA/QC flags from instrument to analysis.</p></div>
+          </div>
+        </div>
+        <div class="method-group">
+          <h3>Synthesis and inference</h3>
+          <div class="method-grid">
+            <div><h4>Research synthesis</h4><p>Assembling scattered published studies into open, reusable datasets and leading the working groups that analyze them, to ask questions about decomposition, nutrient cycling and forecasting that no single study can answer.</p></div>
+            <div><h4>Causal inference with observational data</h4><p>Synthesis and monitoring data are observational. I use directed acyclic graphs to make assumptions explicit and choose what to adjust for, and I ask up front what a given dataset, even a global one, can and cannot answer, including whether a quantity is identifiable from it at all.</p></div>
+          </div>
+        </div>
+        <div class="method-group">
+          <h3>Modeling and prediction</h3>
+          <div class="method-grid">
+            <div><h4>Bayesian and hierarchical models</h4><p>Hierarchical and nonlinear models in Stan and brms that share information across sites and studies, carry uncertainty through to predictions, and are compared by cross-validation rather than chosen by habit.</p></div>
+            <div><h4>Process-based models</h4><p>Mechanistic models of decomposition, such as fungal decay under oxygen limitation, used to connect statistical patterns to the processes behind them.</p></div>
+            <div><h4>Forecasting and machine learning</h4><p>Iterative near-term forecasts scored against new observations, synthesis of community forecast challenges, and machine-learning models judged by how well they predict new data rather than how well they fit old data.</p></div>
+          </div>
+        </div>
+        <div class="method-group">
+          <h3>Sharing and teaching</h3>
+          <div class="method-grid">
+            <div><h4>Open data and software</h4><p>R packages such as litterbayes, the lab-data pipelines and QA/QC reports behind the center's monitoring, and published datasets such as the global detrital nutrient database.</p></div>
+            <div><h4>Teaching the methods</h4><p>Graduate Quantitative Biology at Baylor, and a workshop on scoring and synthesizing ecological forecasts with the NEON Forecasting Challenge catalogue.</p></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="publications" class="section wrap">
+    <div class="section-inner">
+      <div class="section-head"><h2>Selected publications</h2></div>
+      <div class="section-body">
+        <div class="pub">
+          <span class="year">2025</span>
+          <div><a href="https://doi.org/10.1002/lol2.70029">Revisiting <em>k</em>: time-varying stream litter breakdown rates</a>
+            <p>Robbins, Matthaeus, Eckert, et al. · Limnology &amp; Oceanography Letters</p></div>
+        </div>
+        <div class="pub">
+          <span class="year">2025</span>
+          <div><a href="https://doi.org/10.1002/eap.70004">What can we learn from 100,000 freshwater forecasts? A synthesis from the NEON Ecological Forecasting Challenge</a>
+            <p>Olsson, Carey, Boettiger, … Robbins, … Thomas · Ecological Applications</p></div>
+        </div>
+        <div class="pub">
+          <span class="year">2023</span>
+          <div><a href="https://doi.org/10.1002/ecy.4060">Nutrient and stoichiometry dynamics of decomposing litter in stream ecosystems: a global synthesis</a>
+            <p>Robbins, Halvorson, Manning, et al. · Ecology</p></div>
+        </div>
+        <div class="pub">
+          <span class="year">2020</span>
+          <div><a href="https://doi.org/10.1111/fwb.13478">Low-level dissolved organic carbon subsidies drive a trophic upsurge in a boreal stream</a>
+            <p>Robbins, Yeager, Cook, et al. · Freshwater Biology</p></div>
+        </div>
+        <div class="pub">
+          <span class="year">2019</span>
+          <div><a href="https://doi.org/10.1111/fwb.13410">Leaf litter identity alters the timing of lotic nutrient dynamics</a>
+            <p>Robbins, Matthaeus, Cook, et al. · Freshwater Biology</p></div>
+        </div>
+        <a class="arrow-link" href="#TODO-scholar">All publications on Google Scholar ↗</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer wrap">
+  <span>© 2026 Caleb J. Robbins</span>
+  <div>
+    <span>Caleb_Robbins [at] baylor [dot] edu</span>
+    <a href="#TODO-github">GitHub</a>
+    <a href="#TODO-scholar">Google Scholar</a>
+  </div>
+</footer>
+
+</body>
+</html>

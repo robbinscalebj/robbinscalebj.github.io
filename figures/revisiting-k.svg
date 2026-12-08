@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 620 420">
+<path d="M64 40 V372 H560" fill="none" stroke="#BCC2CA" stroke-width="1.5"></path>
+<text x="24" y="214" transform="rotate(-90 24 214)" text-anchor="middle" fill="#525A64" font-size="16" font-family="Geist, Helvetica, Arial, sans-serif">Mass remaining</text>
+<text x="312" y="406" text-anchor="middle" fill="#525A64" font-size="16" font-family="Geist, Helvetica, Arial, sans-serif">Time in stream</text>
+<g fill="none" stroke="#C2C8D0" stroke-width="1.25">
+<path d="M64.0 56.0 L102.0 71.4 L140.0 86.1 L178.0 100.0 L216.0 113.3 L254.0 125.9 L292.0 137.9 L330.0 149.3 L368.0 160.2 L406.0 170.5 L444.0 180.3 L482.0 189.7 L520.0 198.6"></path>
+<path d="M64.0 56.0 L102.0 81.3 L140.0 104.5 L178.0 125.9 L216.0 145.6 L254.0 163.7 L292.0 180.3 L330.0 195.7 L368.0 209.8 L406.0 222.7 L444.0 234.7 L482.0 245.6 L520.0 255.8"></path>
+<path d="M64.0 56.0 L83.0 113.3 L102.0 160.2 L121.0 198.6 L140.0 230.0 L159.0 255.8 L178.0 276.8 L197.0 294.1 L216.0 308.2 L235.0 319.8 L254.0 329.2 L292.0 343.3 L330.0 352.8 L368.0 359.1 L406.0 363.4 L444.0 366.2 L482.0 368.1 L520.0 369.4"></path>
+</g>
+<path d="M64.0 56.0 L83.0 82.5 L102.0 106.7 L121.0 129.0 L140.0 149.3 L159.0 168.0 L178.0 185.1 L197.0 200.7 L216.0 215.1 L235.0 228.2 L254.0 240.3 L273.0 251.3 L292.0 261.4 L311.0 270.7 L330.0 279.2 L349.0 286.9 L368.0 294.1 L387.0 300.6 L406.0 306.6 L425.0 312.1 L444.0 317.1 L463.0 321.7 L482.0 325.9 L501.0 329.8 L520.0 333.3" fill="none" stroke="#525A64" stroke-width="1.5" stroke-dasharray="5 6"></path>
+<path d="M64.0 56.0 L75.4 103.9 L86.8 140.2 L98.2 168.0 L109.6 189.8 L121.0 207.1 L132.4 221.0 L143.8 232.3 L155.2 241.6 L166.6 249.2 L178.0 255.6 L189.4 261.0 L200.8 265.5 L212.2 269.3 L223.6 272.6 L235.0 275.4 L257.8 279.9 L280.6 283.2 L303.4 285.8 L326.2 287.7 L349.0 289.1 L371.8 290.3 L394.6 291.1 L417.4 291.8 L440.2 292.3 L463.0 292.7 L485.8 293.0 L520.0 293.3" fill="none" stroke="#1E4F8F" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"></path>
+<g fill="#FFFFFF" stroke="#1E4F8F" stroke-width="2">
+<circle cx="109.6" cy="189.8" r="5"></circle><circle cx="155.2" cy="241.6" r="5"></circle><circle cx="223.6" cy="272.6" r="5"></circle><circle cx="292" cy="284.6" r="5"></circle><circle cx="383.2" cy="290.7" r="5"></circle><circle cx="474.4" cy="292.9" r="5"></circle>
+</g>
+<text x="530" y="299" fill="#1E4F8F" font-size="18" font-family="Geist Mono, Menlo, monospace">k(t)</text>
+<text x="530" y="339" fill="#525A64" font-size="15" font-family="Geist, Helvetica, Arial, sans-serif">constant k</text>
+</svg>
