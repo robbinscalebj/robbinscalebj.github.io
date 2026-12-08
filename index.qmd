@@ -10,7 +10,7 @@ pagetitle: "Caleb J. Robbins"
 
 ::::: {.hero}
 :::: {.intro}
-[CR]{.portrait aria-hidden="true"}
+![](portrait.jpeg){.portrait}
 
 # Caleb J. Robbins
 
