@@ -1,32 +1,43 @@
 # Caleb J. Robbins: personal site
 
-A static site (HTML, CSS, a little JavaScript) served by GitHub Pages. There is no build step: what's in this folder is what gets published.
+A Quarto project. You edit `index.qmd`, `quarto render` builds the site into `docs/`, and GitHub Pages serves `docs/`.
 
 ```
-index.html        the page
-styles.css        all styling; colours are the variables at the top
-script.js         the cycling hero figure
-figures/          the four hero figures (SVG)
-files/            the CV PDF goes here
-.nojekyll         tells GitHub Pages to serve the files as they are
+index.qmd       all page content, in Markdown
+styles.css      the design; colours are the variables at the top
+_quarto.yml     render settings
+header.html     fonts, page description, loads script.js
+script.js       the cycling hero figure
+figures/        the four hero figures
+icons/          research-area and download icons
+files/          the CV PDF goes here
+docs/           the rendered site: generated, so commit it but don't edit it
 ```
+
+## Editing `index.qmd`
+
+- Each section is a fenced div, `::::: {#work .ruled}`, holding a `.section-head` (the heading on the left) and a `.section-body` (the content on the right). Keep the colons balanced.
+- Work cards are `::: {.card}` blocks; research areas are `::: {.area .icon-…}` blocks.
+- Methods and publications are definition lists: the term on one line, then `:   ` and the text.
+- The hero figures are the only raw HTML block. Edit captions in each image's `data-title` and `data-caption`.
+- Links still to fill in start with `#TODO-`; search for `TODO`.
+
+Run `quarto preview` while editing to see changes live. Opening `docs/index.html` straight from disk hides the icons, because browsers block them on `file://` pages.
 
 ## First publish (GitHub Desktop)
 
 1. Rename this folder to `USERNAME.github.io`, using your GitHub username.
-2. In GitHub Desktop: **File › Add local repository**, choose the folder, and accept the offer to create a repository there.
-3. Commit, then **Publish repository**. Untick "Keep this code private". Pages needs a public repo on a free account.
-4. On github.com, open the repo's **Settings › Pages**. Set the source to **Deploy from a branch**, then `main` and `/ (root)`. The site appears at `https://USERNAME.github.io` a minute or two later.
+2. **File › Add local repository**, choose the folder, and accept the offer to create a repository.
+3. Commit, then **Publish repository**. Untick "Keep this code private": Pages needs a public repo on a free account.
+4. On github.com, open **Settings › Pages** and set **Deploy from a branch**, `main`, `/docs`. The site appears at `https://USERNAME.github.io` a minute or two later.
 
-## Before it goes live
+After that, every update is: edit, `quarto render`, commit (including `docs/`), push.
 
-- **Links.** Every link still to fill in starts with `#TODO-`. Search `index.html` for `TODO` (GitHub profile, Google Scholar, litterbayes, the Revisiting k and polymixis code repos, the CRASR organization).
-- **CV.** Add the PDF as `files/Robbins_CV.pdf`. The name has to stay fixed so the links keep working.
-- **Portrait (optional).** Save a square photo as `portrait.jpg` in the root folder, then replace `<div class="portrait" aria-hidden="true">CR</div>` with `<img class="portrait" src="portrait.jpg" alt="Caleb Robbins">`.
+## CV
 
-## Updating the CV
+Put the PDF at `files/Robbins_CV.pdf` and render. Rendering copies it into `docs/files/`. The name has to stay fixed so the links keep working.
 
-The CV pipeline stays in its own private repo; only the PDF comes here. A last target there can copy it into this folder under the fixed name:
+The CV pipeline stays in its own private repo; a last target there can copy the PDF here:
 
 ```r
 tar_target(
@@ -39,12 +50,12 @@ tar_target(
 )
 ```
 
-`cv_pdf` is the pipeline's PDF target. `site_cv_path` is this repo's `files/Robbins_CV.pdf` on your machine; it differs between computers, so keep it with your other settings. After a rebuild, commit and push here.
+`cv_pdf` is the pipeline's PDF target. `site_cv_path` is this repo's `files/Robbins_CV.pdf` on your machine; it differs between computers, so keep it with your other settings.
 
-## Swapping in real figures
+## Portrait
 
-The hero figures are drawn illustrations. To use a real figure, add the file to `figures/` (SVG or PNG; about 620 × 420 fits best). Then point its `<img>` in `index.html` at the new file, and update its `alt`, `data-title` and `data-caption`.
+Save a square photo as `portrait.jpg` next to `index.qmd`. Then replace `[CR]{.portrait aria-hidden="true"}` with `![](portrait.jpg){.portrait fig-alt="Caleb Robbins"}`.
 
-## Previewing
+## Real figures
 
-Open `index.html` in a browser. Everything works locally except the fonts, which load from Google Fonts when you're online.
+The hero figures are drawn illustrations. To use a real one, add it to `figures/` (SVG or PNG; about 620 × 420 fits best), then update that image's `src`, `alt`, `data-title` and `data-caption` in `index.qmd`.

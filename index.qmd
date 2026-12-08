@@ -1,0 +1,228 @@
+---
+pagetitle: "Caleb J. Robbins"
+---
+
+::: {.site-header}
+[Caleb J. Robbins](#){.site-name}
+
+[Work](#work) [Research](#research) [Methods](#methods) [Publications](#publications) [CV](files/cv.pdf){.pill}
+:::
+
+::::: {.hero}
+:::: {.intro}
+[CR]{.portrait aria-hidden="true"}
+
+# Caleb J. Robbins
+
+[Assistant Research Scientist, Center for Reservoir and Aquatic Systems Research, Baylor University]{.role}
+
+[I study how carbon and nutrients move from landscapes into freshwaters, how they change once there, and whether we can predict those dynamics as environments change.]{.lede}
+
+::: {.buttons}
+[Download CV](files/cv.pdf){.button .primary} [GitHub](https://github.com/robbinscalebj){.button} [Google Scholar](https://scholar.google.com/citations?user=qfhwQXsAAAAJ&hl=en){.button}
+:::
+
+<!-- Email is spelled out, not linked, to keep it away from address scrapers -->
+::: {.contact}
+ORCID 0000-0001-9579-295X
+
+Caleb_Robbins \[at\] baylor \[dot\] edu
+:::
+::::
+
+<!-- Hero figures: each img carries its own caption in data-title and data-caption -->
+```{=html}
+<figure class="carousel" aria-label="Figures from my work">
+  <div class="slides">
+    <img class="slide is-active" src="figures/revisiting-k.svg"
+      alt="Illustration: litter decay curves, with a highlighted curve whose breakdown rate changes over time"
+      data-title="Revisiting k." data-caption="Illustration: stream litter seldom breaks down at one constant rate; k changes as litter ages.">
+    <img class="slide" src="figures/litterbayes.svg" aria-hidden="true"
+      alt="Illustration: posterior draws of a two-pool decomposition model around its mean, with observed litter-bag points"
+      data-title="litterbayes." data-caption="Illustration: a two-pool decomposition model fit in a Bayesian framework, with posterior draws around the mean.">
+    <img class="slide" src="figures/polymixis.svg" aria-hidden="true"
+      alt="Illustration: high-frequency dissolved oxygen with mixing-driven drops, then a forecast whose uncertainty band widens"
+      data-title="Polymixis and predictability." data-caption="Illustration: mixing events knock high-frequency dissolved oxygen down, and forecast uncertainty widens with lead time.">
+    <img class="slide" src="figures/reservoir-profiles.svg" aria-hidden="true"
+      alt="Illustration: reservoir water temperature by depth through a season, with brief mixing events and fall turnover"
+      data-title="CRASR monitoring data." data-caption="Illustration: reservoir temperature by depth through a season. Stratification builds, mixing breaks it briefly, then turnover.">
+  </div>
+  <figcaption><strong class="caption-title">Revisiting k.</strong> <span class="caption-text">Illustration: stream litter seldom breaks down at one constant rate; k changes as litter ages.</span></figcaption>
+  <div class="carousel-controls" hidden>
+    <div class="dots">
+      <button type="button" aria-label="Show figure 1: Revisiting k" aria-pressed="true"></button>
+      <button type="button" aria-label="Show figure 2: litterbayes" aria-pressed="false"></button>
+      <button type="button" aria-label="Show figure 3: Polymixis and predictability" aria-pressed="false"></button>
+      <button type="button" aria-label="Show figure 4: CRASR monitoring data" aria-pressed="false"></button>
+    </div>
+    <button type="button" class="pause">Pause</button>
+  </div>
+</figure>
+```
+:::::
+
+::::: {#work .ruled}
+:::: {.section-head}
+## Selected work
+
+[All repositories ↗](https://github.com/robbinscalebj){.arrow-link}
+::::
+
+:::: {.section-body .cards}
+::: {.card}
+[R package · in development]{.kind}
+
+### litterbayes {.mono}
+
+Bayesian models for litter-bag decomposition data, including nonlinear two-pool mass-loss models fit with brms. Headed for CRAN.
+
+[Repository ↗](https://github.com/robbinscalebj/litterbayes){.arrow-link}
+:::
+
+::: {.card}
+[Paper and code · L&O Letters, 2025]{.kind}
+
+### Revisiting k
+
+Stream litter breakdown is usually summarized with a single constant rate, k. This paper shows that breakdown rates vary through time.
+
+[Paper ↗](https://doi.org/10.1002/lol2.70029){.arrow-link} [Code ↗](https://github.com/robbinscalebj/revisiting-k){.arrow-link}
+:::
+
+::: {.card}
+[Paper and code · Limnology & Oceanography]{.kind}
+
+### Polymixis and predictability
+
+Does frequent mixing make high-frequency dissolved oxygen harder to predict in lakes and reservoirs? A test of where machine learning-based predictions hold up and where they break.
+
+[Paper ↗](https://doi.org/10.1002/lno.12650){.arrow-link} [Code ↗](https://github.com/robbinscalebj/ReservoirDO-Predictability){.arrow-link}
+:::
+
+::: {.card}
+[GitHub organization]{.kind}
+
+### CRASR on GitHub
+
+Open data-science work in my organization at Baylor University, the Center for Reservoir and Aquatic Systems Research: water-quality analysis pipelines and lab databasing software, open where possible.
+
+[Organization ↗](https://github.com/CRASR){.arrow-link}
+:::
+::::
+:::::
+
+::::: {#research .ruled}
+:::: {.section-head}
+## Research {#research-heading}
+::::
+
+:::: {.section-body .areas}
+::: {.area .icon-leaf}
+### Detritus and organic matter
+
+How leaves, wood and dissolved organic carbon fuel stream food webs and cycle nutrients as they decompose, from single-stream experiments to global syntheses.
+:::
+
+::: {.area .icon-watershed}
+### Watershed controls on water quality
+
+From central Alaska to central Texas: how land cover, storms, drought and wastewater set the nutrients that reach streams and reservoirs, and how those controls shift over decades.
+:::
+
+::: {.area .icon-algae}
+### Eutrophication in lakes and reservoirs
+
+How nitrogen and phosphorus supply, nitrogen fixation and stoichiometry shape phytoplankton, cyanobacteria and water clarity in nutrient-rich lakes and reservoirs.
+:::
+
+::: {.area .icon-forecast}
+### Ecological predictability
+
+When can we forecast water quality, and why do forecasts fail? I test predictability across sites, timescales and conditions, such as reservoirs that mix frequently, and treat forecast failures as clues to how these systems work.
+:::
+::::
+:::::
+
+::::: {#methods .ruled}
+:::: {.section-head}
+## Methods {#methods-heading}
+
+[How I measure, combine and model freshwater data, and how I check that the answers hold up.]{.note}
+::::
+
+:::: {.section-body .methods}
+### Data
+
+Field experiments
+:   Whole-stream dissolved organic carbon additions in a boreal Alaska headwater, stream mesocosms that compare leaf species, and flow-controlled experimental channels for nutrient effects on decomposition.
+
+Long-term and high-frequency records
+:   Decades of monitoring records from central Alaska streams, analyzed alongside high-frequency temperature and oxygen profiles in reservoirs and storm-event samples that catch the nutrient pulses routine grab samples miss.
+
+Lab analytics and data quality
+:   Nutrient chemistry and dissolved-gas methods such as membrane-inlet mass spectrometry, run through pipelines that carry detection limits and QA/QC flags from instrument to analysis.
+
+### Synthesis and inference
+
+Research synthesis
+:   Assembling scattered published studies into open, reusable datasets and leading the working groups that analyze them, to ask questions about decomposition, nutrient cycling and forecasting that no single study can answer.
+
+Causal inference with observational data
+:   Synthesis and monitoring data are observational. I use directed acyclic graphs to make assumptions explicit and choose what to adjust for, and I ask up front what a given dataset, even a global one, can and cannot answer, including whether a quantity is identifiable from it at all.
+
+### Modeling and prediction
+
+Bayesian and hierarchical models
+:   Hierarchical and nonlinear models in Stan and brms that share information across sites and studies, carry uncertainty through to predictions, and are compared by cross-validation rather than chosen by habit.
+
+Process-based models
+:   Mechanistic models of decomposition, such as fungal decay under oxygen limitation, used to connect statistical patterns to the processes behind them.
+
+Forecasting and machine learning
+:   Iterative near-term forecasts scored against new observations, synthesis of community forecast challenges, and machine-learning models judged by how well they predict new data rather than how well they fit old data.
+
+### Sharing and teaching
+
+Open data and software
+:   R packages such as litterbayes, the lab-data pipelines and QA/QC reports behind the center's monitoring, and published datasets such as the global detrital nutrient database.
+
+Teaching the methods
+:   Graduate Quantitative Biology at Baylor, and a workshop on scoring and synthesizing ecological forecasts with the NEON Forecasting Challenge catalogue.
+::::
+:::::
+
+::::: {#publications .ruled}
+:::: {.section-head}
+## Selected publications
+::::
+
+:::: {.section-body .pubs}
+2025
+:   [Revisiting *k*: time-varying stream litter breakdown rates](https://doi.org/10.1002/lol2.70029)\
+    [Robbins, Matthaeus, Eckert, et al. · Limnology & Oceanography Letters]{.authors}
+
+2025
+:   [What can we learn from 100,000 freshwater forecasts? A synthesis from the NEON Ecological Forecasting Challenge](https://doi.org/10.1002/eap.70004)\
+    [Olsson, Carey, Boettiger, … Robbins, … Thomas · Ecological Applications]{.authors}
+
+2023
+:   [Nutrient and stoichiometry dynamics of decomposing litter in stream ecosystems: a global synthesis](https://doi.org/10.1002/ecy.4060)\
+    [Robbins, Halvorson, Manning, et al. · Ecology]{.authors}
+
+2020
+:   [Low-level dissolved organic carbon subsidies drive a trophic upsurge in a boreal stream](https://doi.org/10.1111/fwb.13478)\
+    [Robbins, Yeager, Cook, et al. · Freshwater Biology]{.authors}
+
+2019
+:   [Leaf litter identity alters the timing of lotic nutrient dynamics](https://doi.org/10.1111/fwb.13410)\
+    [Robbins, Matthaeus, Cook, et al. · Freshwater Biology]{.authors}
+
+[All publications on Google Scholar ↗](https://scholar.google.com/citations?user=qfhwQXsAAAAJ&hl=en){.arrow-link}
+::::
+:::::
+
+::: {.site-footer}
+© 2026 Caleb J. Robbins
+
+Caleb_Robbins \[at\] baylor \[dot\] edu [GitHub](#TODO-github) [Google Scholar](https://scholar.google.com/citations?user=qfhwQXsAAAAJ&hl=en)
+:::

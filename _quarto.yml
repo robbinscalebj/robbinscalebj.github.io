@@ -1,0 +1,15 @@
+project:
+  type: website
+  output-dir: docs
+  resources:
+    - figures/
+    - icons/
+    - files/
+    - script.js
+
+format:
+  html:
+    minimal: true
+    section-divs: false
+    css: styles.css
+    include-in-header: header.html
